@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бензин Буинск</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>⛽ Бензин Буинск</h1>
+    <p>Народный мониторинг заправок</p>
+  </header>
+
+  <main>
+    <div id="azs-list">
+      <!-- Список заправок загружается из БД -->
+    </div>
+
+    <div id="report-form" style="display:none;">
+      <h3>✏️ Сообщить о ситуации</h3>
+      <form id="form">
+        <input type="hidden" id="report_azs_id" />
+        
+        <label>Есть 92-й:</label>
+        <select id="has_ai92">
+          <option value="0">Нет</option>
+          <option value="1">Есть</option>
+        </select>
+
+        <label>Есть 95-й:</label>
+        <select id="has_ai95">
+          <option value="0">Нет</option>
+          <option value="1">Есть</option>
+        </select>
+
+        <label>Есть дизель:</label>
+        <select id="has_diesel">
+          <option value="0">Нет</option>
+          <option value="1">Есть</option>
+        </select>
+
+        <label>Очередь:</label>
+        <select id="queue">
+          <option value="нет">Нет</option>
+          <option value="машины 3-5">Машины 3-5</option>
+          <option value="большая">Большая (10+)</option>
+        </select>
+
+        <label>Лимит:</label>
+        <input type="text" id="limit_text" placeholder="20 литров, только 92" />
+
+        <label>Комментарий:</label>
+        <textarea id="comment" rows="2" placeholder="Что ещё важно знать"></textarea>
+
+        <button type="submit">✅ Отправить</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

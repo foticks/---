@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f0f2f5;
+  color: #1a1a2e;
+}
+
+header {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+#azs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.azs-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 2px solid transparent;
+}
+
+.azs-card:hover {
+  border-color: #1a1a2e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+.azs-card .name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.azs-card .address {
+  color: #666;
+  font-size: 14px;
+  margin: 4px 0 12px;
+}
+
+.azs-card .status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.azs-card .badge {
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge.green {
+  background: #d4edda;
+  color: #155724;
+}
+
+.badge.red {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.badge.yellow {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.azs-card .queue {
+  background: #e9ecef;
+  padding: 4px 14px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.azs-card .limit {
+  color: #856404;
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.azs-card .comment {
+  color: #555;
+  font-size: 14px;
+  margin: 4px 0;
+  background: #f8f9fa;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.azs-card .updated {
+  color: #999;
+  font-size: 12px;
+  margin-top: 8px;
+  text-align: right;
+}
+
+.azs-card .report-btn {
+  margin-top: 12px;
+  padding: 8px 20px;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  width: 100%;
+}
+
+.azs-card .report-btn:hover {
+  background: #2a2a4e;
+}
+
+#report-form {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 20px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  display: none;
+}
+
+#report-form h3 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: #1a1a2e;
+}
+
+#form label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin: 12px 0 4px;
+}
+
+#form select,
+#form input,
+#form textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  background: #fafafa;
+  transition: 0.2s;
+}
+
+#form select:focus,
+#form input:focus,
+#form textarea:focus {
+  outline: none;
+  border-color: #1a1a2e;
+  background: white;
+}
+
+#form button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 16px;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#form button:hover {
+  background: #2a2a4e;
+}
+
+#form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.error {
+  text-align: center;
+  padding: 40px;
+  color: #dc3545;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 10px;
+  }
+  
+  .azs-card {
+    padding: 16px;
+  }
+  
+  header h1 {
+    font-size: 20px;
+  }
+}
